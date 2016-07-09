@@ -7,5 +7,5 @@ Les corpus sont fabriqués à partir de textes dans la langue d'enseignement (fr
 ###Identification des fonctions
 Les textes sont écrits normalement, une phrase par ligne. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
 ###Nombre des noms
-Dans sa version française, le projet Kalaba repose sur la présence d'une marque explicite de pluriel ''-s'' sur les noms. Pour un singulier se terminant par un ''s'', il est possible d'utiliser un ''S'' qui passera en minuscule à l'issue du traitement.
+Dans sa version française, le projet Kalaba repose sur la présence d'une marque explicite de pluriel _-s_ sur les noms. Pour un singulier se terminant par un _s_, il est possible d'utiliser un _S_ qui passera en minuscule à l'issue du traitement.
 
