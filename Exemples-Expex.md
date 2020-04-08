@@ -1,0 +1,1 @@
+Ce script modifie les exemples générés par Phrases2 pour les préparer au format du module expex de LaTeX.
