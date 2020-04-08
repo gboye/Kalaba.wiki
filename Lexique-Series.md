@@ -1,0 +1,1 @@
+Ce script produit les déclarations LaTeX qui seront utilisées dans les documents finaux.
