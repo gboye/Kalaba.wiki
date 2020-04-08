@@ -1,0 +1,4 @@
+Ce script génère les déclarations de phrases qui sont incluses dans le document LaTeX final.
+* Exemples.tex : les exemples bruts kalaba-français
+* Exemples-Corr.tex : les exemples avec kalaba-glose-français
+* Exemples-Corr-Decoupe.tex : les exemples avec kalaba-decoupage-glose-français
