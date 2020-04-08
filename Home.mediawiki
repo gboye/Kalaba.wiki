@@ -4,6 +4,12 @@ Le but du projet Kalaba est de produire un ensemble de traitement permettant de 
 =Construction des corpus=
 Les corpus sont fabriqués à partir de textes dans la langue d'enseignement (français) et traduits automatiquement vers les langues artificielles.
 ==Description des textes==
+Les textes sont limités à des structures basiques : 
+* des phrases simples, un seul verbe par phrase, conjugué à un temps fini simple
+* le sujet et le verbe sont obligatoires
+* seuls le sujet et le COD sont des compléments directs, tous les autres compléments doivent être prépositionnels 
+** pas d'appositions
+** pas d'attributs, pas de compléments/circonstants non-prépositionnels
 ===Identification des fonctions===
 Les textes sont écrits normalement, une phrase par ligne. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
 
