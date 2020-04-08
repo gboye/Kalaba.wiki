@@ -10,16 +10,19 @@ Les textes sont écrits normalement, une phrase par ligne. Les différents group
 {| class="wikitable"
 !colspan="6"|Format des phrases
 |-
-|rowspan="2"|Pain et beurre
-|Tarte
-|brioches
-|Danois
-|Croissant
+|Sujet (SUJ)
+|Verbe (VER)
+|COD (OBJ)
+|COI (IND)
+|Compléments (COMP)
+|Circonstants (AJOUT)
 |-
-|Fromage
-|Crème glacée
-|Beurre
-|Yaourt
+|le garçon
+|donne
+|un gâteau
+|à la sœur du voisin
+|au travers de la grille
+|devant la maison
 |}
 
 Pour les compléments et les circonstants, il est possible d'en accumuler plusieurs en les séparant par un point-virgules ('';''). Dans ce cas, les deux groupes syntaxiques seront placés l'un à la suite de l'autre dans la position prévue. Il est aussi possible de placer un complément ou un circonstant en tête de phrase (dislocation à gauche) en le faisant précéder d'une virgule ('','').
