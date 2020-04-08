@@ -26,6 +26,23 @@ Les textes sont écrits normalement, une phrase par ligne. Les différents group
 |}
 
 Pour les compléments et les circonstants, il est possible d'en accumuler plusieurs en les séparant par un point-virgules ('';''). Dans ce cas, les deux groupes syntaxiques seront placés l'un à la suite de l'autre dans la position prévue. Il est aussi possible de placer un complément ou un circonstant en tête de phrase (dislocation à gauche) en le faisant précéder d'une virgule ('','').
+{| class="wikitable"
+!colspan="6"|Devant la maison, le garçon mange un gâteau avec les mains sur une assiette.
+|-
+|Sujet (SUJ)
+|Verbe (VER)
+|COD (OBJ)
+|COI (IND)
+|Compléments (COMP)
+|Circonstants (AJOUT)
+|-
+|le garçon
+|mange
+|un gâteau
+|
+|avec les mains ; sur une assiette
+|,devant la maison
+|}
 
 
 ===Nombre des noms===
