@@ -63,3 +63,5 @@ Pour préparer le document LaTex correspondant aux paramètres donnés, il y a 5
 # [[Phrases2]] (variante="")
 # [[Phrases2]] (variante="-Corr")
 # [[Exemples-Expex]] (si le module expex est utilisé dans LaTeX)
+
+Les documents LaTeX appellent un fichier de déclaration du [[vocabulaire]] et un fichier d'[[exemples]].
