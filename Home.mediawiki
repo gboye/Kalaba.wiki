@@ -9,7 +9,8 @@ Les textes sont limités à des structures basiques :
 * le sujet et le verbe sont obligatoires
 * seuls le sujet et le COD sont des compléments directs, tous les autres compléments doivent être prépositionnels 
 ** pas d'appositions
-** pas d'attributs, pas de compléments/circonstants non-prépositionnels
+** pas d'attributs
+** pas de compléments/circonstants non-prépositionnels
 ===Identification des fonctions===
 Les textes sont écrits normalement, une phrase par ligne. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
 
@@ -54,3 +55,11 @@ Pour les compléments et les circonstants, il est possible d'en accumuler plusie
 
 ===Nombre des noms===
 Dans sa version française, le projet Kalaba repose sur la présence d'une marque explicite de pluriel ''-s'' ou ''-x'' sur les noms. Pour un singulier se terminant par un ''s'' ou un ''x'', il est possible d'utiliser un ''S'' ou un ''X'' qui passera en minuscule à l'issue du traitement.
+
+=Utilisation rudimentaire=
+Pour préparer le document LaTex correspondant aux paramètres donnés, il y a 5 étapes.
+# ParFuMor-Series
+# Lexique-Series
+# Phrases2 (variante="")
+# Phrases2 (variante="-Corr")
+# Exemples-Expex (si le module expex est utilisé dans LaTeX)
