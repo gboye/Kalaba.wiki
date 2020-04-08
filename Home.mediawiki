@@ -8,16 +8,16 @@ Les corpus sont fabriqués à partir de textes dans la langue d'enseignement (fr
 Les textes sont écrits normalement, une phrase par ligne. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
 
 {| class="wikitable"
-!colspan="6"|Liste des courses
+!colspan="6"|Format des phrases
 |-
 |rowspan="2"|Pain et beurre
 |Tarte
 |brioches
 |Danois
-|colspan="2"|Croissant
+|Croissant
 |-
 |Fromage
-|colspan="2"|Crème glacée
+|Crème glacée
 |Beurre
 |Yaourt
 |}
