@@ -8,4 +8,4 @@ Le vocabulaire est déclaré via des commandes LaTeX. Chaque élément est décl
 - glose (suffixe G)
 \newcommand{\revasserViPrsTroisSgAG}{\textGlose{rêvasser\cacherGloses{.VI.V1}\cacherGloses{xPRS}\cacherGloses{-VI.V1.A}}}
 
-Ce sont ces commandes qui seront utilisés par Phrases2 pour assembler les phrases dans les fichiers Exemples.tex
+Ce sont ces commandes qui sont utilisés par Phrases2 pour assembler les phrases dans les fichiers Exemples.tex
