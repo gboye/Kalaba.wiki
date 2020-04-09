@@ -12,7 +12,7 @@ Les textes sont limités à des structures basiques :
 ** pas d'attributs
 ** pas de compléments/circonstants non-prépositionnels
 ===Identification des fonctions===
-Les textes sont écrits normalement, une phrase par ligne. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
+Les textes sont écrits normalement, une phrase par ligne dans le fichier [[Phrases.csv]]. Les différents groupes syntaxiques sont tabulés pour séparer le sujet, le verbe, le COD, le COI, les compléments et les circonstants. L'ordre rigide des constituants correspond à la formation canonique et permet une saisie relativement simple des phrases.
 
 {| class="wikitable"
 |+Format des phrases
