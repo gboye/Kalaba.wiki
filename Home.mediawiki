@@ -54,18 +54,19 @@ Pour les compléments et les circonstants, il est possible d'en accumuler plusie
 
 
 ===Nombre des noms===
+
 Dans sa version française, le projet Kalaba repose sur la présence d'une marque explicite de pluriel ''-s'' ou ''-x'' sur les noms. Pour un singulier se terminant par un ''s'' ou un ''x'', il est possible d'utiliser un ''S'' ou un ''X'' qui passera en minuscule à l'issue du traitement.
 
 =Utilisation rudimentaire=
 Pour préparer le document LaTex correspondant aux paramètres donnés, il y a 5 étapes.
 # [[ParFuMor-Series]]
- - codage des règles de [[Blocks.yaml]]
+#* codage des règles de [[Blocks.yaml]]
 # [[Lexique-Series]]
- - génération des fichiers [[Declarations.tex]] à partir de [[Stems.yaml]] et des règles générées par [[ParFuMor-Series]]
+#* génération des fichiers [[Declarations.tex]] à partir de [[Stems.yaml]] et des règles générées par [[ParFuMor-Series]]
 # [[Phrases2]] (variante="")
- - génération des [[Exemples.tex]]
+#* génération des [[Exemples.tex]]
 # [[Phrases2]] (variante="-Corr")
- - génération des fichiers [[Exemples-Corr.tex]]
+#* génération des fichiers [[Exemples-Corr.tex]]
 # [[Exemples-Expex]] (si le module expex est utilisé dans LaTeX)
 
 Les documents LaTeX appellent un fichier de déclaration du [[Declarations.tex|vocabulaire]] et un fichier d''[[Exemples.tex|exemples]].
