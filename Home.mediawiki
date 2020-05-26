@@ -60,10 +60,13 @@ Dans sa version française, le projet Kalaba repose sur la présence d'une marqu
 =Utilisation rudimentaire=
 Pour préparer le document LaTex correspondant aux paramètres donnés, il y a 5 étapes.
 # [[ParFuMor-Series]]
-#* codage des règles de [[Blocks.yaml]]
+#* codage des règles de flexion de [[Blocks.yaml]]
 # [[Lexique-Series]]
 #* génération des fichiers [[Declarations.tex]] à partir de [[Stems.yaml]] et des règles générées par [[ParFuMor-Series]]
 # [[Phrases2]] (variante="")
+#* codage des gloses dans [[Gloses.yaml]]
+#* codage de la morphosyntaxe dans [[MorphoSyntax.yaml]]
+#* codage de la phonologie dans [[Phonology.yaml]]
 #* génération des [[Exemples.tex]]
 # [[Phrases2]] (variante="-Corr")
 #* génération des fichiers [[Exemples-Corr.tex]]
