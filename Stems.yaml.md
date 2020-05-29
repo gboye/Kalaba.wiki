@@ -93,4 +93,4 @@ VER:
     todepo: [protéger, protège, protègent, protégeait, protégeaient]
     vigir: [chercher, cherche, cherchent, cherchait, cherchaient]
 ```
-Le premier niveau définit la catégorie et les niveaux suivants les classes flexionnelles (et les genres pour les noms).
+Le premier niveau définit la catégorie et les niveaux suivants les classes flexionnelles (et les genres pour les noms). Dans la liste de mots en français, le premier est utilisé pour la forme de citation dans les gloses.
